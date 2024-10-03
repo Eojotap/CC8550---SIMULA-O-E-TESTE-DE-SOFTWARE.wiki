@@ -64,3 +64,21 @@
 </div>
 
 <br>
+
+## Quarto Teste
+
+<br>
+
+<div align="center">
+<img src="https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/8.png"/>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+<img src="https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/9.png"/>
+</div>
+
+<br>
