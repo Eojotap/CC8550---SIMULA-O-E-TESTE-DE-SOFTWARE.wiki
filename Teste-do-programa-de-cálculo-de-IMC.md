@@ -1,4 +1,3 @@
-# Teste feitos a partir das especificações do programa:
 
 <br>
 
@@ -8,4 +7,5 @@
 
 <br>
 
+# Teste feitos a partir das especificações do programa:
 # Cálculo do IMC corretamente.
