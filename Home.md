@@ -98,5 +98,5 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
 ![Diagrama de sequência - Solicitar bilhete](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaSolicitar.PNG)
 ### 2.5 Diagrama de Sequência – Solicitar troco
-![Classe de Interação](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaTroco.PNG)
-**Nota:** É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
+![Diagrama de Sequência – Solicitar troco](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaTroco.PNG)
+
