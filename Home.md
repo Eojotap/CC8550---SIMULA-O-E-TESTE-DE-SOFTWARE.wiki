@@ -90,7 +90,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 ## 2. Projeto Orientado a Objetos
 
 ### 2.1 Diagrama de Classes Principal
-
+![Classe Principal](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaClassePrincipal.PNG)
 ### 2.2 Diagrama de Classes de interação
 
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
