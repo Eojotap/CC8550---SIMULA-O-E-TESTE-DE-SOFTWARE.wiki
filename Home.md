@@ -92,11 +92,11 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 ### 2.1 Diagrama de Classes Principal
 ![Classe Principal](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaClassePrincipal.PNG)
 ### 2.2 Diagrama de Classes de interação
-
+![Classe de Interação](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaClasseInteracao.PNG)
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
-
+![Diagrama de sequência - Inserir dinheiro](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaInserir.PNG)
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
-
+![Diagrama de sequência - Solicitar bilhete](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaSolicitar.PNG)
 ### 2.5 Diagrama de Sequência – Solicitar troco
-
+![Classe de Interação](https://github.com/Eojotap/CC8550---SIMULA-O-E-TESTE-DE-SOFTWARE/blob/main/Imagens/DiagramaSequenciaTroco.PNG)
 **Nota:** É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
